@@ -6,7 +6,7 @@ plugins {
 
 android {
     namespace = "com.example.e_commerce_belanja_digital"
-    compileSdk = flutter.compileSdkVersion
+    compileSdk = 37
     ndkVersion = flutter.ndkVersion
 
     compileOptions {
