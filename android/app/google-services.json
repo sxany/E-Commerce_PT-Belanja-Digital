@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "918753065773",
+    "project_id": "belanjadigital",
+    "storage_bucket": "belanjadigital.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:918753065773:android:85f96ea94907782690f1a4",
+        "android_client_info": {
+          "package_name": "com.example.e_commerce_belanja_digital"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCj7pgK91oVuZ8RR8FFIxEqejHwG8ASI98"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
