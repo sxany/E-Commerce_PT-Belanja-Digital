@@ -4,6 +4,7 @@ import '../services/product_service.dart';
 import '../ui_constants.dart';
 import '../utils/format.dart';
 import '../widgets/base64_image.dart';
+import '../widgets/cart_icon_button.dart';
 import 'product_detail_page.dart';
 import 'profile_page.dart';
 
@@ -43,6 +44,7 @@ class _HomePageState extends State<HomePage> {
           ),
         ),
         actions: [
+          const CartIconButton(),
           // Ikon profil / informasi user
           IconButton(
             tooltip: 'Profil',

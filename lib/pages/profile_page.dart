@@ -4,7 +4,9 @@ import '../services/auth_service.dart';
 import '../services/user_service.dart';
 import '../ui_constants.dart';
 import '../widgets/common.dart';
+import 'cart_page.dart';
 import 'my_products_page.dart';
+import 'orders_page.dart';
 import 'product_form_page.dart';
 import 'verification_page.dart';
 
@@ -193,6 +195,28 @@ class ProfilePage extends StatelessWidget {
                         context,
                         MaterialPageRoute(
                             builder: (_) => const MyProductsPage()),
+                      ),
+                    ),
+                    const Divider(height: 1),
+                    ListTile(
+                      leading: const Icon(Icons.shopping_cart,
+                          color: AppColors.primary),
+                      title: const Text('Keranjang Saya'),
+                      trailing: const Icon(Icons.chevron_right),
+                      onTap: () => Navigator.push(
+                        context,
+                        MaterialPageRoute(builder: (_) => const CartPage()),
+                      ),
+                    ),
+                    const Divider(height: 1),
+                    ListTile(
+                      leading: const Icon(Icons.receipt_long,
+                          color: AppColors.primary),
+                      title: const Text('Pesanan Saya'),
+                      trailing: const Icon(Icons.chevron_right),
+                      onTap: () => Navigator.push(
+                        context,
+                        MaterialPageRoute(builder: (_) => const OrdersPage()),
                       ),
                     ),
                     const Divider(height: 1),
